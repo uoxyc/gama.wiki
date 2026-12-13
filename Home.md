@@ -1,5 +1,5 @@
-Welcome to the gama wiki!
-
+[Welcome to the gama wiki!
+](https://github.com/uoxyc/gama/wiki)
 
 
 # GAMA modeling platform
