@@ -1,6 +1,8 @@
 [Welcome to the gama wiki!
 ](https://github.com/uoxyc/gama/wiki)
 
+https://github.com/gama-platform/gama/releases/tag/2025.06.4
+
 
 # GAMA modeling platform
 
